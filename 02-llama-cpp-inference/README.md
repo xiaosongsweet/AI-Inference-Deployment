@@ -1,10 +1,10 @@
 
 
-\# 02 - llama.cpp 大语言模型推理部署实验
+# 02 - llama.cpp 大语言模型推理部署实验
 
 
 
-\## 1. 项目介绍
+## 1. 项目介绍
 
 
 
@@ -16,27 +16,27 @@
 
 
 
-\## 2. 项目目标
+## 2. 项目目标
 
 
 
-\- 掌握 llama.cpp 的基本使用方法。
+- 掌握 llama.cpp 的基本使用方法。
 
-\- 理解 GGUF 模型格式和量化技术。
+- 理解 GGUF 模型格式和量化技术。
 
-\- 学习如何在本地加载和运行大语言模型。
+- 学习如何在本地加载和运行大语言模型。
 
-\- 理解 GPU Offloading（GPU 层卸载）的工作方式。
+- 理解 GPU Offloading（GPU 层卸载）的工作方式。
 
-\- 对比 CPU 和 GPU 的推理性能。
+- 对比 CPU 和 GPU 的推理性能。
 
-\- 理解 Prefill 和 Decode 两个推理阶段的性能差异。
+- 理解 Prefill 和 Decode 两个推理阶段的性能差异。
 
-\- 学习使用运行日志分析硬件资源分配。
+- 学习使用运行日志分析硬件资源分配。
 
 
 
-\## 3. 实验环境
+## 3. 实验环境
 
 
 
@@ -62,7 +62,7 @@
 
 
 
-\## 4. 实验内容
+## 4. 实验内容
 
 
 
@@ -80,19 +80,19 @@
 
 
 
-\## 5. 当前实验结果
+## 5. 当前实验结果
 
 
 
-\- 成功使用 llama.cpp 加载并运行 GGUF 格式模型。
+- 成功使用 llama.cpp 加载并运行 GGUF 格式模型。
 
-\- 成功使用 Vulkan 后端调用 NVIDIA GPU。
+- 成功使用 Vulkan 后端调用 NVIDIA GPU。
 
-\- 成功将 25/25 个可卸载模型层分配到 GPU。
+- 成功将 25/25 个可卸载模型层分配到 GPU。
 
-\- 初步实验中，GPU 推理速度高于 CPU。
+- 初步实验中，GPU 推理速度高于 CPU。
 
-\- GPU 对 Prompt Processing 和 Token Generation 的加速效果存在差异。
+- GPU 对 Prompt Processing 和 Token Generation 的加速效果存在差异。
 
 
 
@@ -104,11 +104,11 @@
 
 
 
-\## 6. 项目目录
+## 6. 项目目录
 
 
 
-```text
+
 
 02-llama-cpp-inference/
 
@@ -120,22 +120,22 @@
 
 └── results/
 
-&#x20;   └── cpu-vs-gpu.md
-
-```
+  └── cpu-vs-gpu.md
 
 
 
-\## 7. 后续计划
+
+
+## 7. 后续计划
 
 
 
-\- 比较不同 GPU Offloading 层数下的推理性能。
+- 比较不同 GPU Offloading 层数下的推理性能。
 
-\- 分析 Prompt 长度对 Prefill 性能的影响。
+- 分析 Prompt 长度对 Prefill 性能的影响。
 
-\- 分析生成长度对 Decode 性能的影响。
+- 分析生成长度对 Decode 性能的影响。
 
-\- 研究 KV Cache 的显存占用。
+- 研究 KV Cache 的显存占用。
 
-\- 进一步学习大语言模型推理优化技术。
+- 进一步学习大语言模型推理优化技术。
